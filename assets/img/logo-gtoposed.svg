@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Logo G-TOPOSED</title>
+  <desc id="logoDesc">Monogramme GTP avec repere topographique.</desc>
+  <defs>
+    <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="32" fill="#0f172a" />
+  <circle cx="80" cy="80" r="52" fill="none" stroke="url(#brandGradient)" stroke-width="8" />
+  <path d="M80 28v20M80 112v20M28 80h20M112 80h20" stroke="#e2e8f0" stroke-width="6" stroke-linecap="round" />
+  <path d="M52 100V60h32" fill="none" stroke="#f8fafc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M70 70h34v30" fill="none" stroke="url(#brandGradient)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
